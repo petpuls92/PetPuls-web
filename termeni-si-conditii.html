@@ -7,28 +7,29 @@
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #0f172a; background: #f8fbff; line-height: 1.68; margin: 0; padding: 32px 16px; }
     .doc { max-width: 860px; margin: 0 auto; background: #ffffff; border: 1px solid #dbe7f5; border-radius: 16px; padding: 36px; box-shadow: 0 10px 26px rgba(21, 101, 216, 0.06); }
+    .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid #e2e8f0; }
+    .lang-select { padding: 7px 12px; border-radius: 10px; border: 1px solid #dbe7f5; background: #f3f8fe; color: #0d47a1; font-weight: 700; font-size: 0.9rem; cursor: pointer; }
     h1 { color: #0d47a1; margin-top: 0; }
     h2 { color: #1565d8; margin-top: 28px; font-size: 1.2rem; }
     .meta { background: #eef5fe; padding: 14px 18px; border-radius: 12px; font-size: 0.94rem; margin-bottom: 24px; }
+    .box { background: #eef5fe; border: 1px solid #bfdbfe; padding: 18px; border-radius: 12px; margin: 18px 0; }
+    .warn { background: #fff7ed; border-left: 4px solid #ea580c; padding: 14px 18px; border-radius: 8px; margin-top: 20px; }
     .prevail { background: #f1f5f9; border-left: 4px solid #1565d8; padding: 14px 18px; margin-top: 28px; font-style: italic; }
-    a { color: #1565d8; }
+    a { color: #1565d8; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
   <div class="doc">
-    <p><a href="index.html">← Înapoi la PetPuls (petpuls.app)</a></p>
-    <h1>Termeni și Condiții de Utilizare — PetPuls</h1>
-    <div class="meta">
-      <strong>Ultima actualizare:</strong> Decembrie 2026<br>
-      <strong>Platformă:</strong> PetPuls (<code>petpuls.app</code>)<br>
-      <strong>Operator / Furnizor:</strong> Bughianu Cristi-Ionut, persoană fizică, Str. Theodor Sperantia 98, Sector 3, București, România<br>
-      <strong>Email de contact:</strong> <a href="mailto:contact.petpuls@gmail.com">contact.petpuls@gmail.com</a>
+    <div class="top-bar">
+      <a href="index.html" data-i18n="back_home">← Înapoi la PetPuls (petpuls.app)</a>
+      <select id="langSwitcher" class="lang-select" aria-label="Language"></select>
     </div>
-
-    <h2>1. Acceptarea Termenilor și Obiectul Platformei</h2>
+    <h1 data-i18n="terms_h1">Termeni și Condiții de Utilizare — PetPuls</h1>
+    <div class="meta" data-i18n="terms_meta"><strong>Ultima actualizare:</strong> Decembrie 2026<br><strong>Platformă:</strong> PetPuls (<code>petpuls.app</code>)<br><strong>Operator / Furnizor:</strong> Bughianu Cristi-Ionut, persoană fizică, Str. Theodor Sperantia 98, Sector 3, București, România<br><strong>Email de contact:</strong> <a href="mailto:contact.petpuls@gmail.com">contact.petpuls@gmail.com</a></div>
+    <div data-i18n="terms_body"><h2>1. Acceptarea Termenilor și Obiectul Platformei</h2>
     <p>PetPuls este o platformă digitală (aplicație mobilă și site-ul <code>petpuls.app</code>) care conectează stăpânii de animale, prestatorii, business-urile din domeniul pet-care, crescătorii și organizațiile non-profit / adăposturile (ONG) pe o hartă interactivă, facilitând descoperirea serviciilor, adopțiile, foster-ul, voluntariatul, evenimentele, punctele comunitare, știrile și alertele de animale pierdute sau găsite.</p>
     <p>Prin crearea unui cont sau utilizarea platformei PetPuls, confirmi că ai cel puțin 18 ani (sau ai acordul părintelui/tutorelui legal, conform legii) și accepți prezentul document.</p>
-
     <h2>2. Tipuri de Conturi și Utilizare</h2>
     <ul>
       <li><strong>Stăpân / Comunitate (<code>owner</code>):</strong> acces la funcțiile de bază (profil, fișe animale, hartă, anunțuri, chat, puncte comunitare, alerte) și opțional statutul <strong>Stăpân Premium / Susținător</strong>.</li>
@@ -36,7 +37,6 @@
       <li><strong>Business (<code>business</code>):</strong> cabinete/clinici veterinare, saloane, hoteluri/pensiuni (cu contor locuri libere), pet shop-uri, crescătorii (cu anunțuri de litiere) și centre de dresaj, cu posibilitatea revendicării sau adăugării locației.</li>
       <li><strong>ONG / Adăpost (<code>ngo_shelter</code>):</strong> adăposturi, asociații și fundații, cu verificare și posibilitatea de a publica anunțuri de donații, cazuri urgente și cereri de voluntari.</li>
     </ul>
-
     <h2>3. Abonamente, Plăți și Perioada de Grație</h2>
     <ul>
       <li><strong>Stăpân (bază) și ONG / Adăpost:</strong> gratuite în regimul de bază / permanent, conform specificațiilor platformei.</li>
@@ -46,18 +46,16 @@
     </ul>
     <p>Plățile pentru abonamentele digitale sunt procesate prin magazinele oficiale de aplicații (<strong>Google Play Billing</strong> și <strong>Apple In-App Purchase</strong>, sincronizate prin <strong>RevenueCat</strong>), conform regulilor fiecărui magazin. La expirarea unui abonament plătit se poate aplica o <strong>perioadă de grație de 7 zile</strong>, după care funcțiile sau vizibilitatea aferente se restrâng până la reînnoire, fără ștergerea automată a contului sau a istoricului existent.</p>
     <p>La lansare, PetPuls nu intermediază financiar plățile directe dintre utilizatori și nu reține comisioane din înțelegerile dintre aceștia.</p>
-
     <h2>4. Conținutul Utilizatorilor, Adopții și Responsabilitatea Serviciilor</h2>
     <p>Utilizatorii sunt singurii responsabili pentru anunțurile, fotografiile, recenziile, mesajele și informațiile publicate (inclusiv detaliile privind vaccinarea, sterilizarea sau starea de sănătate a animalelor la adopții ori litiere). PetPuls oferă infrastructura de conectare și informare și nu garantează calitatea, legalitatea sau siguranța serviciilor oferite de terți ori a interacțiunilor directe dintre utilizatori.</p>
-    <p><strong>Donații și strângeri de fonduri:</strong> PetPuls nu organizează strângeri de fonduri, nu intermediază plăți sau donații și nu este responsabil pentru eventualele sume de bani, transferuri ori bunuri oferite direct de utilizatori către persoane fizice sau organizații din comunitate. Utilizatorii sunt sfătuiți să verifice întotdeauna autenticitatea cazurilor înainte de a oferi sprijin financiar și să raporteze imediat orice suspiciune de fraudă.</p>
     <p>Conținutul abuziv, înșelător, ilegal, de tip spam sau care încalcă bunăstarea animalelor poate fi moderat, ascuns, suspendat sau eliminat, iar conturile recidivante pot fi restricționate sau închise.</p>
-
     <h2>5. Ștergerea Contului și Legea Aplicabilă</h2>
-    <p>Poți efectua sau solicita ștergerea permanentă a contului direct din aplicație sau prin pagina dedicată <a href="delete-account.html"><code>petpuls.app/delete-account</code></a>. Prezentul document este guvernat de legislația aplicabilă din România și Uniunea Europeană.</p>
-
-    <div class="prevail">
-      Acest document este redactat în limba română. Orice traducere într-o altă limbă este pusă la dispoziție exclusiv cu titlu informativ; în caz de neconcordanță sau divergență de interpretare între versiuni, <strong>versiunea în limba română prevalează</strong>.
-    </div>
+    <p>Poți efectua sau solicita ștergerea permanentă a contului direct din aplicație sau prin pagina dedicată <a href="delete-account.html"><code>petpuls.app/delete-account</code></a>. Prezentul document este guvernat de legislația aplicabilă din România și Uniunea Europeană.</p></div>
+    <div class="prevail" data-i18n="legal_prevail">Acest document este redactat oficial în limba română (cu versiune de referință în limba engleză). Traducerile în celelalte limbi europene sunt puse la dispoziție pentru informarea clară a utilizatorilor; în caz de neconcordanță sau divergență de interpretare juridică, <strong>versiunea în limba română prevalează</strong>.</div>
   </div>
+  <script src="translations.js"></script>
+  <script>
+    initPetPulsI18n("terms");
+  </script>
 </body>
 </html>

@@ -7,19 +7,26 @@
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #0f172a; background: #f8fbff; line-height: 1.68; margin: 0; padding: 32px 16px; }
     .doc { max-width: 780px; margin: 0 auto; background: #ffffff; border: 1px solid #dbe7f5; border-radius: 16px; padding: 36px; box-shadow: 0 10px 26px rgba(21, 101, 216, 0.06); }
+    .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid #e2e8f0; }
+    .lang-select { padding: 7px 12px; border-radius: 10px; border: 1px solid #dbe7f5; background: #f3f8fe; color: #0d47a1; font-weight: 700; font-size: 0.9rem; cursor: pointer; }
     h1 { color: #0d47a1; margin-top: 0; }
-    h2 { color: #1565d8; margin-top: 24px; font-size: 1.18rem; }
+    h2 { color: #1565d8; margin-top: 28px; font-size: 1.2rem; }
+    .meta { background: #eef5fe; padding: 14px 18px; border-radius: 12px; font-size: 0.94rem; margin-bottom: 24px; }
     .box { background: #eef5fe; border: 1px solid #bfdbfe; padding: 18px; border-radius: 12px; margin: 18px 0; }
     .warn { background: #fff7ed; border-left: 4px solid #ea580c; padding: 14px 18px; border-radius: 8px; margin-top: 20px; }
-    a { color: #1565d8; }
+    .prevail { background: #f1f5f9; border-left: 4px solid #1565d8; padding: 14px 18px; margin-top: 28px; font-style: italic; }
+    a { color: #1565d8; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
   <div class="doc">
-    <p><a href="index.html">← Înapoi la PetPuls (petpuls.app)</a></p>
-    <h1>Ștergerea Permanentă a Contului — PetPuls</h1>
-    <p>Această pagină descrie pașii prin care utilizatorii aplicației mobile <strong>PetPuls</strong> (<code>petpuls.app</code>) își pot șterge permanent contul și datele asociate, conform cerințelor Google Play, Apple App Store și GDPR.</p>
-
+    <div class="top-bar">
+      <a href="index.html" data-i18n="back_home">← Înapoi la PetPuls (petpuls.app)</a>
+      <select id="langSwitcher" class="lang-select" aria-label="Language"></select>
+    </div>
+    <h1 data-i18n="delete_h1">Ștergerea Permanentă a Contului — PetPuls</h1>
+    <div data-i18n="delete_body"><p>Această pagină descrie pașii prin care utilizatorii aplicației mobile <strong>PetPuls</strong> (<code>petpuls.app</code>) își pot șterge permanent contul și datele asociate, conform cerințelor Google Play, Apple App Store și GDPR.</p>
     <div class="box">
       <h2>Metoda 1: Direct din aplicația mobilă PetPuls (Instant)</h2>
       <ol>
@@ -28,22 +35,23 @@
         <li>Apasă pe opțiunea <strong>„Șterge contul permanent”</strong> și confirmă acțiunea.</li>
       </ol>
     </div>
-
     <div class="box">
       <h2>Metoda 2: Prin solicitare pe email (dacă nu mai ai acces la aplicație)</h2>
       <p>Trimite un email de pe adresa asociată contului tău către <strong><a href="mailto:contact.petpuls@gmail.com">contact.petpuls@gmail.com</a></strong> cu subiectul <em>„Solicitare ștergere cont PetPuls”</em>. Solicitarea va fi procesată în cel mult <strong>30 de zile</strong> calendaristice (de regulă în 1–5 zile lucrătoare), cu confirmare pe email.</p>
     </div>
-
     <h2>Ce date sunt șterse și ce se păstrează</h2>
     <ul>
       <li><strong>Se șterg permanent:</strong> profilul de utilizator, fișele animalelor, anunțurile active, fotografiile încărcate, locațiile asociate contului și preferințele salvate.</li>
       <li><strong>Abonamente active:</strong> ștergerea contului din aplicație nu anulează automat reînnoirea unui abonament activ din Google Play sau Apple App Store — te rugăm să anulezi abonamentul din setările magazinului de aplicații înainte de ștergere.</li>
       <li><strong>Excepții legale:</strong> eventuale jurnale tehnice de securitate sau evidențe necesare conform obligațiilor legale pot fi păstrate temporar în formă minimă, strict pe durata impusă de lege.</li>
     </ul>
-
     <div class="warn">
       <strong>Atenție:</strong> Ștergerea contului este definitivă și ireversibilă. După finalizare, datele și istoricul nu mai pot fi recuperate.
-    </div>
+    </div></div>
   </div>
+  <script src="translations.js"></script>
+  <script>
+    initPetPulsI18n("delete");
+  </script>
 </body>
 </html>

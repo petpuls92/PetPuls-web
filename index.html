@@ -61,18 +61,6 @@
       color: var(--blue-dark);
       text-decoration: none !important;
     }
-    .brand-logo {
-      width: 40px;
-      height: 40px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, var(--blue-primary), #3b82f6);
-      color: #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.25rem;
-      box-shadow: 0 4px 12px rgba(21, 101, 216, 0.25);
-    }
     nav {
       display: flex;
       align-items: center;
@@ -468,17 +456,17 @@
   <!-- HEADER -->
   <header>
     <div class="nav-container">
-<a href="#top" class="brand" style="gap: 10px;">
-  <svg width="38" height="38" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M32 57C32 57 8 41.6 8 22.5C8 14.2 14.5 8 22.4 8C27.1 8 30.4 10.3 32 13.2C33.6 10.3 36.9 8 41.6 8C49.5 8 56 14.2 56 22.5C56 41.6 32 57 32 57Z" fill="#1565D8"/>
-    <ellipse cx="22.5" cy="24" rx="3.4" ry="4.6" transform="rotate(-18 22.5 24)" fill="#FFFFFF"/>
-    <ellipse cx="29.2" cy="20.2" rx="3.4" ry="4.6" transform="rotate(-6 29.2 20.2)" fill="#FFFFFF"/>
-    <ellipse cx="36.2" cy="20.6" rx="3.4" ry="4.6" transform="rotate(8 36.2 20.6)" fill="#FFFFFF"/>
-    <ellipse cx="41.8" cy="24.8" rx="3.4" ry="4.6" transform="rotate(20 41.8 24.8)" fill="#FFFFFF"/>
-    <path d="M32 27.5C25.5 27.5 21.5 32.2 22.2 37.3C22.7 40.8 25.8 42.5 28.8 41.4C30.1 40.9 31.1 40.5 32 40.5C32.9 40.5 33.9 40.9 35.2 41.4C38.2 42.5 41.3 40.8 41.8 37.3C42.5 32.2 38.5 27.5 32 27.5Z" fill="#FFFFFF"/>
-  </svg>
-  <span>PetPuls</span>
-</a>
+      <a href="#top" class="brand" style="gap: 10px;">
+        <svg width="38" height="38" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M32 57C32 57 8 41.6 8 22.5C8 14.2 14.5 8 22.4 8C27.1 8 30.4 10.3 32 13.2C33.6 10.3 36.9 8 41.6 8C49.5 8 56 14.2 56 22.5C56 41.6 32 57 32 57Z" fill="#1565D8"/>
+          <ellipse cx="22.5" cy="24" rx="3.4" ry="4.6" transform="rotate(-18 22.5 24)" fill="#FFFFFF"/>
+          <ellipse cx="29.2" cy="20.2" rx="3.4" ry="4.6" transform="rotate(-6 29.2 20.2)" fill="#FFFFFF"/>
+          <ellipse cx="36.2" cy="20.6" rx="3.4" ry="4.6" transform="rotate(8 36.2 20.6)" fill="#FFFFFF"/>
+          <ellipse cx="41.8" cy="24.8" rx="3.4" ry="4.6" transform="rotate(20 41.8 24.8)" fill="#FFFFFF"/>
+          <path d="M32 27.5C25.5 27.5 21.5 32.2 22.2 37.3C22.7 40.8 25.8 42.5 28.8 41.4C30.1 40.9 31.1 40.5 32 40.5C32.9 40.5 33.9 40.9 35.2 41.4C38.2 42.5 41.3 40.8 41.8 37.3C42.5 32.2 38.5 27.5 32 27.5Z" fill="#FFFFFF"/>
+        </svg>
+        <span>PetPuls</span>
+      </a>
       <nav>
         <a href="#scop" data-i18n="nav_purpose">Scopul aplicației</a>
         <a href="#abonamente" data-i18n="nav_plans">Abonamente</a>
@@ -487,16 +475,7 @@
         <a href="delete-account.html" data-i18n="nav_delete">Ștergere cont</a>
       </nav>
 
-      <select id="langSwitcher" class="lang-select" aria-label="Selectează limba">
-        <option value="ro">RO · Română</option>
-        <option value="en">EN · English</option>
-        <option value="hu">HU · Magyar</option>
-        <option value="bg">BG · Български</option>
-        <option value="de">DE · Deutsch</option>
-        <option value="fr">FR · Français</option>
-        <option value="es">ES · Español</option>
-        <option value="it">IT · Italiano</option>
-      </select>
+      <select id="langSwitcher" class="lang-select" aria-label="Language"></select>
     </div>
   </header>
 
@@ -584,75 +563,75 @@
       <div class="plans-grid">
         <div class="plan-card">
           <div>
-            <span class="plan-tag">Owner · Bază</span>
-            <h3>Stăpân / Comunitate</h3>
-            <div class="plan-price">Gratuit</div>
-            <div class="plan-subprice">Permanent</div>
+            <span class="plan-tag" data-i18n="p1_tag">Owner · Bază</span>
+            <h3 data-i18n="p1_t">Stăpân / Comunitate</h3>
+            <div class="plan-price" data-i18n="p1_price">Gratuit</div>
+            <div class="plan-subprice" data-i18n="p1_sub">Permanent</div>
             <ul class="plan-list">
-              <li>Profil personal și fișe animale</li>
-              <li>Acces complet la hartă și servicii</li>
-              <li>Anunțuri adopții, pierdut/găsit &amp; chat</li>
-              <li>Puncte comunitare și evenimente</li>
+              <li data-i18n="p1_li1">Profil personal și fișe animale</li>
+              <li data-i18n="p1_li2">Acces complet la hartă și servicii</li>
+              <li data-i18n="p1_li3">Anunțuri adopții, pierdut/găsit &amp; chat</li>
+              <li data-i18n="p1_li4">Puncte comunitare și evenimente</li>
             </ul>
           </div>
         </div>
 
         <div class="plan-card featured">
           <div>
-            <span class="plan-tag">Owner · Susținător</span>
-            <h3>Stăpân Premium</h3>
-            <div class="plan-price">2 € / lună</div>
-            <div class="plan-subprice">sau 20 € / an (opțional)</div>
+            <span class="plan-tag" data-i18n="p2_tag">Owner · Susținător</span>
+            <h3 data-i18n="p2_t">Stăpân Premium</h3>
+            <div class="plan-price" data-i18n="p2_price">2 € / lună</div>
+            <div class="plan-subprice" data-i18n="p2_sub">sau 20 € / an (opțional)</div>
             <ul class="plan-list">
-              <li>Toate funcțiile contului de bază</li>
-              <li>Insignă de susținător al comunității</li>
-              <li>Funcții extinse și opțiuni suplimentare</li>
-              <li>Sprijini dezvoltarea ecosistemului PetPuls</li>
+              <li data-i18n="p2_li1">Toate funcțiile contului de bază</li>
+              <li data-i18n="p2_li2">Insignă de susținător al comunității</li>
+              <li data-i18n="p2_li3">Funcții extinse și opțiuni suplimentare</li>
+              <li data-i18n="p2_li4">Sprijini dezvoltarea ecosistemului PetPuls</li>
             </ul>
           </div>
         </div>
 
         <div class="plan-card">
           <div>
-            <span class="plan-tag">Individual Provider</span>
-            <h3>Prestator Individual</h3>
-            <div class="plan-price">4 € / lună</div>
-            <div class="plan-subprice">sau 40 € / an · 4–6 luni gratuit la lansare</div>
+            <span class="plan-tag" data-i18n="p3_tag">Individual Provider</span>
+            <h3 data-i18n="p3_t">Prestator Individual</h3>
+            <div class="plan-price" data-i18n="p3_price">4 € / lună</div>
+            <div class="plan-subprice" data-i18n="p3_sub">sau 40 € / an · 4–6 luni gratuit la lansare</div>
             <ul class="plan-list">
-              <li>Pet sitting, dresaj, grooming mobil, pet taxi</li>
-              <li>Afișare pe hartă cu rază de acoperire</li>
-              <li>Mesagerie directă cu clienții</li>
-              <li>Recenzii și portofoliu servicii</li>
+              <li data-i18n="p3_li1">Pet sitting, dresaj, grooming mobil, pet taxi</li>
+              <li data-i18n="p3_li2">Afișare pe hartă cu rază de acoperire</li>
+              <li data-i18n="p3_li3">Mesagerie directă cu clienții</li>
+              <li data-i18n="p3_li4">Recenzii și portofoliu servicii</li>
             </ul>
           </div>
         </div>
 
         <div class="plan-card">
           <div>
-            <span class="plan-tag">Business</span>
-            <h3>Business / Companie</h3>
-            <div class="plan-price">5 € / lună</div>
-            <div class="plan-subprice">sau 50 € / an · 4–6 luni gratuit la lansare</div>
+            <span class="plan-tag" data-i18n="p4_tag">Business</span>
+            <h3 data-i18n="p4_t">Business / Companie</h3>
+            <div class="plan-price" data-i18n="p4_price">5 € / lună</div>
+            <div class="plan-subprice" data-i18n="p4_sub">sau 50 € / an · 4–6 luni gratuit la lansare</div>
             <ul class="plan-list">
-              <li>Cabinete veterinare, saloane, pet shop-uri</li>
-              <li>Hoteluri/pensiuni (contor locuri libere)</li>
-              <li>Crescătorii (anunțuri litiere) &amp; centre dresaj</li>
-              <li>Revendicare sau adăugare locație pe hartă</li>
+              <li data-i18n="p4_li1">Cabinete veterinare, saloane, pet shop-uri</li>
+              <li data-i18n="p4_li2">Hoteluri/pensiuni (contor locuri libere)</li>
+              <li data-i18n="p4_li3">Crescătorii (anunțuri litiere) &amp; centre dresaj</li>
+              <li data-i18n="p4_li4">Revendicare sau adăugare locație pe hartă</li>
             </ul>
           </div>
         </div>
 
         <div class="plan-card">
           <div>
-            <span class="plan-tag">NGO / Shelter</span>
-            <h3>ONG / Adăpost</h3>
-            <div class="plan-price">Gratuit</div>
-            <div class="plan-subprice">Pentru organizații verificate</div>
+            <span class="plan-tag" data-i18n="p5_tag">NGO / Shelter</span>
+            <h3 data-i18n="p5_t">ONG / Adăpost</h3>
+            <div class="plan-price" data-i18n="p5_price">Gratuit</div>
+            <div class="plan-subprice" data-i18n="p5_sub">Pentru organizații verificate</div>
             <ul class="plan-list">
-              <li>Profil verificat de adăpost / asociație</li>
-              <li>Anunțuri adopții, foster și cazuri urgente</li>
-              <li>Campanii donații și apeluri voluntari</li>
-              <li>Vizibilitate dedicată pe harta comunității</li>
+              <li data-i18n="p5_li1">Profil verificat de adăpost / asociație</li>
+              <li data-i18n="p5_li2">Anunțuri adopții, foster și cazuri urgente</li>
+              <li data-i18n="p5_li3">Campanii donații și apeluri voluntari</li>
+              <li data-i18n="p5_li4">Vizibilitate dedicată pe harta comunității</li>
             </ul>
           </div>
         </div>
@@ -676,19 +655,19 @@
 
       <div class="news-grid" id="newsContainer">
         <article class="card">
-          <div class="news-date">Lansare · PetPuls</div>
-          <h3>Bine ai venit în comunitatea PetPuls!</h3>
-          <p>Pregătim lansarea hărții interactive pentru stăpâni, prestatori, cabinete veterinare și adăposturi din toată țara.</p>
+          <div class="news-date" data-i18n="n1_tag">Lansare · PetPuls</div>
+          <h3 data-i18n="n1_t">Bine ai venit în comunitatea PetPuls!</h3>
+          <p data-i18n="n1_d">Pregătim lansarea hărții interactive pentru stăpâni, prestatori, cabinete veterinare și adăposturi din toată țara.</p>
         </article>
         <article class="card">
-          <div class="news-date">Siguranță · Ghid</div>
-          <h3>Cum funcționează alertele pentru animale pierdute sau găsite</h3>
-          <p>Poți publica rapid o alertă cu locația pe hartă și poze clare, astfel încât utilizatorii din apropiere să poată ajuta imediat.</p>
+          <div class="news-date" data-i18n="n2_tag">Siguranță · Ghid</div>
+          <h3 data-i18n="n2_t">Cum funcționează alertele pentru animale pierdute sau găsite</h3>
+          <p data-i18n="n2_d">Poți publica rapid o alertă cu locația pe hartă și poze clare, astfel încât utilizatorii din apropiere să poată ajuta imediat.</p>
         </article>
         <article class="card">
-          <div class="news-date">Comunitate · ONG</div>
-          <h3>Conturi gratuite pentru adăposturi și asociații</h3>
-          <p>Organizațiile non-profit beneficiază de profil verificat gratuit pentru adopții, foster, cazuri urgente și voluntariat.</p>
+          <div class="news-date" data-i18n="n3_tag">Comunitate · ONG</div>
+          <h3 data-i18n="n3_t">Conturi gratuite pentru adăposturi și asociații</h3>
+          <p data-i18n="n3_d">Organizațiile non-profit beneficiază de profil verificat gratuit pentru adopții, foster, cazuri urgente și voluntariat.</p>
         </article>
       </div>
     </div>
@@ -707,26 +686,26 @@
       <div class="legal-grid">
         <div class="legal-card">
           <div>
-            <h3>Termeni și Condiții</h3>
-            <p style="color: var(--text-muted); font-size: 0.94rem;">Regulile de utilizare a aplicației PetPuls, tipurile de conturi, abonamentele și responsabilitățile utilizatorilor.</p>
+            <h3 data-i18n="l1_t">Termeni și Condiții</h3>
+            <p style="color: var(--text-muted); font-size: 0.94rem;" data-i18n="l1_d">Regulile de utilizare a aplicației PetPuls, tipurile de conturi, abonamentele și responsabilitățile utilizatorilor.</p>
           </div>
-          <a href="termeni-si-conditii.html" class="btn-outline">Citește Termenii și Condițiile</a>
+          <a href="termeni-si-conditii.html" class="btn-outline" data-i18n="l1_btn">Citește Termenii și Condițiile</a>
         </div>
 
         <div class="legal-card">
           <div>
-            <h3>Politica de Confidențialitate (GDPR)</h3>
-            <p style="color: var(--text-muted); font-size: 0.94rem;">Ce date colectăm, de ce le folosim, cum sunt securizate și care sunt drepturile tale conform Regulamentului (UE) 2016/679.</p>
+            <h3 data-i18n="l2_t">Politica de Confidențialitate (GDPR)</h3>
+            <p style="color: var(--text-muted); font-size: 0.94rem;" data-i18n="l2_d">Ce date colectăm, de ce le folosim, cum sunt securizate și care sunt drepturile tale conform Regulamentului (UE) 2016/679.</p>
           </div>
-          <a href="politica-confidentialitate.html" class="btn-outline">Citește Politica GDPR</a>
+          <a href="politica-confidentialitate.html" class="btn-outline" data-i18n="l2_btn">Citește Politica GDPR</a>
         </div>
 
         <div class="legal-card">
           <div>
-            <h3>Ștergere Cont și Date</h3>
-            <p style="color: var(--text-muted); font-size: 0.94rem;">Instrucțiuni clare pentru ștergerea permanentă a contului direct din aplicație sau prin solicitare dedicată.</p>
+            <h3 data-i18n="l3_t">Ștergere Cont și Date</h3>
+            <p style="color: var(--text-muted); font-size: 0.94rem;" data-i18n="l3_d">Instrucțiuni clare pentru ștergerea permanentă a contului direct din aplicație sau prin solicitare dedicată.</p>
           </div>
-          <a href="delete-account.html" class="btn-outline">Mergi la Ștergere Cont</a>
+          <a href="delete-account.html" class="btn-outline" data-i18n="l3_btn">Mergi la Ștergere Cont</a>
         </div>
       </div>
     </div>
@@ -736,197 +715,35 @@
   <footer id="contact">
     <div class="footer-inner">
       <div>
-        <strong>© 2026 PetPuls (<code>petpuls.app</code>)</strong> — Din grijă și iubire pentru animale.<br>
+        <strong>© 2026 PetPuls (<code>petpuls.app</code>)</strong> — <span data-i18n="footer_tagline">Din grijă și iubire pentru animale.</span><br>
         <span style="font-size: 0.86rem; color: #bfdbfe;">
-          Date de contact: Bughianu Cristi-Ionut · Str. Theodor Sperantia 98, Sector 3, București, România<br>
+          <span data-i18n="footer_contact">Date de contact: Bughianu Cristi-Ionut · Str. Theodor Sperantia 98, Sector 3, București, România</span><br>
           Email: <a href="mailto:contact.petpuls@gmail.com" style="color: #ffffff; text-decoration: underline;">contact.petpuls@gmail.com</a> · Tel: <a href="tel:+40741922719" style="color: #ffffff; text-decoration: underline;">+40 741 922 719</a>
         </span>
       </div>
       <div class="footer-links">
-        <a href="termeni-si-conditii.html">Termeni și Condiții</a>
-        <a href="politica-confidentialitate.html">Politica de Confidențialitate</a>
-        <a href="delete-account.html">Ștergere Cont</a>
-        <a href="#" onclick="document.getElementById('cookieBanner').style.display='flex'; return false;">Setări Cookie</a>
+        <a href="termeni-si-conditii.html" data-i18n="footer_terms">Termeni și Condiții</a>
+        <a href="politica-confidentialitate.html" data-i18n="footer_privacy">Politica de Confidențialitate</a>
+        <a href="delete-account.html" data-i18n="footer_delete">Ștergere Cont</a>
+        <a href="#" onclick="document.getElementById('cookieBanner').style.display='flex'; return false;" data-i18n="footer_cookies">Setări Cookie</a>
       </div>
     </div>
   </footer>
 
   <!-- COOKIE BANNER -->
   <div class="cookie-banner" id="cookieBanner">
-    <p>
+    <p data-i18n="cookie_text">
       Folosim cookie-uri strict necesare pentru funcționarea site-ului (ex. salvarea limbii selectate) și, cu acordul tău, cookie-uri statistice anonime. Detalii în <a href="politica-confidentialitate.html">Politica de Confidențialitate</a>.
     </p>
     <div class="cookie-actions">
-      <button class="cookie-btn" onclick="saveCookieChoice('necessary')">Doar necesare</button>
-      <button class="cookie-btn accept" onclick="saveCookieChoice('all')">Acceptă tot</button>
+      <button class="cookie-btn" onclick="saveCookieChoice('necessary')" data-i18n="cookie_nec">Doar necesare</button>
+      <button class="cookie-btn accept" onclick="saveCookieChoice('all')" data-i18n="cookie_all">Acceptă tot</button>
     </div>
   </div>
 
+  <script src="translations.js"></script>
   <script>
-    const translations = {
-      ro: {
-        nav_purpose: "Scopul aplicației",
-        nav_plans: "Abonamente",
-        nav_news: "Știri",
-        nav_legal: "Termeni & GDPR",
-        nav_delete: "Ștergere cont",
-        hero_badge: "Aplicație mobilă · Comunitate & Hartă Pet-Care",
-        hero_motto: "Din grijă și <span>iubire</span> pentru animale",
-        hero_sub: "Tot ce ține de îngrijirea animalelor într-un singur loc: hartă interactivă cu servicii locale, adopții, foster, voluntariat, evenimente, puncte comunitare, știri și alerte rapide pentru animale pierdute sau găsite.",
-        btn_download: "⬇ Descarcă aplicația PetPuls",
-        btn_explore: "Vezi funcțiile",
-        store_note: "Disponibil pe Android (Google Play) și iOS (App Store) · petpuls.app",
-        purpose_title: "Scopul aplicației PetPuls",
-        purpose_sub: "Conectăm stăpânii de animale, prestatorii, business-urile din domeniu, crescătorii și adăposturile (ONG) într-un ecosistem transparent, rapid și ușor de folosit.",
-        plans_title: "Abonamente și Tipuri de Cont",
-        news_title: "Știri și Noutăți PetPuls",
-        legal_title: "Transparență, Documente Legale & Cont"
-      },
-      en: {
-        nav_purpose: "App Purpose",
-        nav_plans: "Subscriptions",
-        nav_news: "News",
-        nav_legal: "Terms & Privacy",
-        nav_delete: "Delete Account",
-        hero_badge: "Mobile App · Pet-Care Map & Community",
-        hero_motto: "Out of care and <span>love</span> for animals",
-        hero_sub: "Everything for pet care in one place: interactive map with local services, adoptions, foster, volunteering, events, community spots, news, and fast lost & found pet alerts.",
-        btn_download: "⬇ Download PetPuls App",
-        btn_explore: "Explore Features",
-        store_note: "Available on Android (Google Play) and iOS (App Store) · petpuls.app",
-        purpose_title: "The Purpose of PetPuls",
-        purpose_sub: "Connecting pet owners, individual providers, pet-care businesses, breeders, and NGO shelters in one transparent and easy-to-use ecosystem.",
-        plans_title: "Subscriptions & Account Types",
-        news_title: "PetPuls News & Updates",
-        legal_title: "Transparency, Legal Documents & Account"
-      },
-      hu: {
-        nav_purpose: "Az alkalmazás célja",
-        nav_plans: "Előfizetések",
-        nav_news: "Hírek",
-        nav_legal: "Feltételek & GDPR",
-        nav_delete: "Fiók törlése",
-        hero_badge: "Mobilalkalmazás · Kisállat-közösség és Térkép",
-        hero_motto: "Gondoskodásból és <span>szeretetből</span> az állatokért",
-        hero_sub: "Minden egy helyen a kisállatokért: interaktív térkép helyi szolgáltatásokkal, örökbefogadás, ideiglenes befogadás, önkéntesség, események, hírek és gyors riasztások elveszett vagy talált állatokról.",
-        btn_download: "⬇ PetPuls alkalmazás letöltése",
-        btn_explore: "Funkciók megtekintése",
-        store_note: "Elérhető Androidon (Google Play) és iOS-en (App Store) · petpuls.app",
-        purpose_title: "A PetPuls alkalmazás célja",
-        purpose_sub: "Összekötjük az állattartókat, szolgáltatókat, kisállat-vállalkozásokat, tenyésztőket és menhelyeket egy átlátható közösségi térképen.",
-        plans_title: "Előfizetések és Fióktípusok",
-        news_title: "PetPuls Hírek és Újdonságok",
-        legal_title: "Átláthatóság, Jogi Dokumentumok és Fiók"
-      },
-      bg: {
-        nav_purpose: "Цел на приложението",
-        nav_plans: "Абонаменти",
-        nav_news: "Новини",
-        nav_legal: "Условия и GDPR",
-        nav_delete: "Изтриване на акаунт",
-        hero_badge: "Мобилно приложение · Карта и общност за домашни любимци",
-        hero_motto: "От грижа и <span>любов</span> към животните",
-        hero_sub: "Всичко за грижата за домашните любимци на едно място: интерактивна карта с местни услуги, осиновяване, приемен дом, доброволчество, събития, новини и бързи сигнали за изгубени или намерени животни.",
-        btn_download: "⬇ Изтегли приложението PetPuls",
-        btn_explore: "Виж функциите",
-        store_note: "Налично за Android (Google Play) и iOS (App Store) · petpuls.app",
-        purpose_title: "Целта на приложението PetPuls",
-        purpose_sub: "Свързваме собственици на домашни любимци, доставчици на услуги, бизнеси, развъдници и приюти (НПО) в една прозрачна екосистема.",
-        plans_title: "Абонаменти и видове акаунти",
-        news_title: "Новини от PetPuls",
-        legal_title: "Прозрачност, правни документи и акаунт"
-      },
-      de: {
-        nav_purpose: "Zweck der App",
-        nav_plans: "Abonnements",
-        nav_news: "Neuigkeiten",
-        nav_legal: "AGB & Datenschutz",
-        nav_delete: "Konto löschen",
-        hero_badge: "Mobile App · Haustier-Karte & Community",
-        hero_motto: "Aus Fürsorge und <span>Liebe</span> zu Tieren",
-        hero_sub: "Alles für die Tierpflege an einem Ort: interaktive Karte mit lokalen Diensten, Adoptionen, Pflegestellen, Freiwilligenarbeit, Events, News und schnellen Suchmeldungen.",
-        btn_download: "⬇ PetPuls App herunterladen",
-        btn_explore: "Funktionen ansehen",
-        store_note: "Verfügbar für Android (Google Play) und iOS (App Store) · petpuls.app",
-        purpose_title: "Der Zweck von PetPuls",
-        purpose_sub: "Wir verbinden Tierhalter, Dienstleister, Tierpflege-Unternehmen, Züchter und Tierheime auf einer transparenten Karte.",
-        plans_title: "Abonnements & Kontotypen",
-        news_title: "PetPuls Neuigkeiten",
-        legal_title: "Transparenz, Rechtliches & Konto"
-      },
-      fr: {
-        nav_purpose: "Objectif de l'app",
-        nav_plans: "Abonnements",
-        nav_news: "Actualités",
-        nav_legal: "CGU & Confidentialité",
-        nav_delete: "Supprimer le compte",
-        hero_badge: "Application mobile · Carte & Communauté Animaux",
-        hero_motto: "Par soin et <span>amour</span> pour les animaux",
-        hero_sub: "Tout pour le bien-être animal au même endroit : carte interactive des services locaux, adoptions, familles d'accueil, bénévolat, événements, actualités et alertes animaux perdus ou trouvés.",
-        btn_download: "⬇ Télécharger l'application PetPuls",
-        btn_explore: "Découvrir les fonctions",
-        store_note: "Disponible sur Android (Google Play) et iOS (App Store) · petpuls.app",
-        purpose_title: "L'objectif de PetPuls",
-        purpose_sub: "Connecter propriétaires d'animaux, prestataires, professionnels, éleveurs et refuges (ONG) sur une carte claire et utile.",
-        plans_title: "Abonnements et Types de Compte",
-        news_title: "Actualités PetPuls",
-        legal_title: "Transparence, Mentions Légales & Compte"
-      },
-      es: {
-        nav_purpose: "Propósito de la app",
-        nav_plans: "Suscripciones",
-        nav_news: "Noticias",
-        nav_legal: "Términos y Privacidad",
-        nav_delete: "Eliminar cuenta",
-        hero_badge: "App móvil · Mapa y Comunidad de Mascotas",
-        hero_motto: "Por cuidado y <span>amor</span> a los animales",
-        hero_sub: "Todo para el cuidado de tus mascotas en un solo lugar: mapa interactivo con servicios locales, adopciones, acogida, voluntariado, eventos, noticias y alertas de mascotas perdidas o encontradas.",
-        btn_download: "⬇ Descargar la app PetPuls",
-        btn_explore: "Ver funciones",
-        store_note: "Disponible en Android (Google Play) y iOS (App Store) · petpuls.app",
-        purpose_title: "El propósito de PetPuls",
-        purpose_sub: "Conectamos dueños de mascotas, cuidadores, negocios del sector, criadores y protectoras (ONG) en un ecosistema claro y cercano.",
-        plans_title: "Suscripciones y Tipos de Cuenta",
-        news_title: "Noticias y Novedades PetPuls",
-        legal_title: "Transparencia, Documentos Legales y Cuenta"
-      },
-      it: {
-        nav_purpose: "Scopo dell'app",
-        nav_plans: "Abbonamenti",
-        nav_news: "Notizie",
-        nav_legal: "Termini e Privacy",
-        nav_delete: "Elimina account",
-        hero_badge: "App mobile · Mappa e Community Animali",
-        hero_motto: "Per cura e <span>amore</span> verso gli animali",
-        hero_sub: "Tutto per la cura degli animali in un unico posto: mappa interattiva con servizi locali, adozioni, affido, volontariato, eventi, notizie e avvisi rapidi per animali smarriti o ritrovati.",
-        btn_download: "⬇ Scarica l'app PetPuls",
-        btn_explore: "Scopri le funzioni",
-        store_note: "Disponibile su Android (Google Play) e iOS (App Store) · petpuls.app",
-        purpose_title: "Lo scopo di PetPuls",
-        purpose_sub: "Colleghiamo proprietari di animali, operatori, attività pet-care, allevatori e rifugi (ONG) in un unico ecosistema.",
-        plans_title: "Abbonamenti e Tipi di Account",
-        news_title: "Notizie e Novità PetPuls",
-        legal_title: "Trasparenza, Documenti Legali e Account"
-      }
-    };
-
-    const switcher = document.getElementById("langSwitcher");
-    function applyLang(lang) {
-      const dict = translations[lang] || translations.ro;
-      document.documentElement.lang = lang;
-      document.querySelectorAll("[data-i18n]").forEach(el => {
-        const key = el.getAttribute("data-i18n");
-        if (dict[key]) el.innerHTML = dict[key];
-      });
-      localStorage.setItem("petpuls_lang", lang);
-    }
-
-    switcher.addEventListener("change", e => applyLang(e.target.value));
-    const savedLang = localStorage.getItem("petpuls_lang");
-    if (savedLang && translations[savedLang]) {
-      switcher.value = savedLang;
-      applyLang(savedLang);
-    }
+    initPetPulsI18n("index");
 
     function saveCookieChoice(choice) {
       localStorage.setItem("petpuls_cookies", choice);
